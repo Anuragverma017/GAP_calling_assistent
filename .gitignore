@@ -1,0 +1,4 @@
+.env
+__pycache__/
+*.pyc
+pyttsx3_output.mp3

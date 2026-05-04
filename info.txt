@@ -1,0 +1,5 @@
+isme calling add nahi hai , or 3 functions add kiya gaya hai.
+no input per messege 
+if user don't reply for 4 seconds agent reply please speak or ask questions
+if user talk to us for 5 minits the call cut with messege that , we will connect you to human agent .
+calling cut functionality bhi add kardi gai hai .
